@@ -3,3 +3,73 @@ Header background - #FFDBAA
 button - #805215
 Header Text - #553100
 Main background - #D4A76A*/
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #d4a76a;
+}
+
+header {
+  background: #ffdbaa;
+  color: #553100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 50px;
+  border-bottom: 2px solid black;
+}
+
+h1 {
+  font-size: 44px;
+  letter-spacing: 8px;
+}
+
+nav button,
+.card button,
+.about button {
+  background: #805215;
+  color: white;
+  font-weight: bold;
+  border: 2px solid #553100;
+  padding: 18px 35px;
+  font-size: 24px;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-around;
+  padding: 45px;
+}
+
+.card {
+  background: white;
+  width: 350px;
+  padding: 25px;
+  box-shadow: 0 0 15px #553100;
+}
+
+.card h2,
+.about h2 {
+  text-align: center;
+}
+
+.card p,
+.about p {
+  font-size: 22px;
+}
+
+.card button {
+  width: 100%;
+}
+
+.about {
+  background: white;
+  margin: 0 85px 60px;
+  padding: 20px;
+  box-shadow: 0 0 15px #553100;
+}
+
+.about button {
+  width: 100%;
+}
